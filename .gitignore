@@ -1,0 +1,26 @@
+# Secrets — never commit
+.env
+*.pem
+fordefi_secret/
+
+# Virtual environment
+polymarketDemo/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test state files (contain private keys)
+wallets_test.json
+wallets_*.json
+
+# Local artifacts
+*.tgz
+*.tar.gz
